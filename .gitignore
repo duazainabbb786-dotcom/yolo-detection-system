@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.pt
+data/detections.csv
+.DS_Store
